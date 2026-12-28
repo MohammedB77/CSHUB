@@ -9,15 +9,15 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
     <link rel="icon" sizes="32x32" href="LandingBage\codersslogo.png">
     <link rel="icon" sizes="192x192" href="LandingBage\codersslogo.png">
+    
 </head>
 <body>
 
     <header class="top-bar">
-        <nav>
+        <nav aria-label="التنقل الرئيسي">
             <ul>
                 <li><a href="index.html" id ="home">الرئيسية</a></li> 
-                <li><a href="studyplan.html " id="studyplan" class="active-link">الخطة الدراسية</a></li>
-                 <!-- <li><a href="courses.html" id="roadmap">دليل علوم الحاسب</a></li> -->
+                <li><a href="studyplan.html" id="studyplan" class="active-link">الخطة الدراسية</a></li>
                 <li><a href="StudentResources.html" id = "student-resources">أدوات الطالب</a></li>
                 <li><a href="certificates.html" id = "certificates">الشهادات المهنية</a></li>
             </ul>
@@ -25,7 +25,8 @@
     </header>
 
 
-    <main class="study-plan-container">
+
+    <main id="main-content" class="study-plan-container">
         
         <div class="header-section">
             <h1 class="main-title">قسم علوم الحاسوب</h1>
@@ -34,8 +35,24 @@
                 <i class="fas fa-info-circle"></i>
                 <span>تم تجهيز المقررات الدراسية بالترميز "عال" والذي يدل على قسم علوم الحاسوب</span>
             </div>
-        </div>
+             
+    <!-- التنبيه الثاني: داخل المنطقة البنفسجية -->
+    <a href="https://hu.edu.ye/compfac/cs/"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="curriculum-notice">
 
+        <i class="fas fa-exclamation-circle"></i>
+
+        <span>
+            تنبيه: قد تتغير المقررات الدراسية وفقًا للتحديثات المعتمدة من إدارة القسم ورئاسة الجامعة.
+            <strong>اضغط هنا للاطلاع على الموقع الرسمي للقسم.</strong>
+        </span>
+
+    </a>
+
+</div>
+        
                 <section class="semester-level">
             <h2 class="level-title">
                 <span class="level-title-content">المستوى الأول (الفصل الدراسي الأول)</span>
@@ -85,7 +102,7 @@
                     </thead>
                     <tbody>
                         <tr><td>١</td><td>عرب ١٢١</td><td>اللغة العربية ٢</td><td>٢</td><td>٠</td><td>٢</td></tr>
-                        <tr><td>٢</td><td>نجل ١٢٢</td><td>اللغة الإنجليزية ٢</td><td>٣</td><td>٠</td><td>٣</td></tr>
+                        <tr><td>٢</td><td>نجل ١٢٢</td><td>اللغة الإنجليزية ٢</td><td>٣</td><td>٠</td><td>٢</td></tr>
                         <tr><td>٣</td><td>سلم ١٢٣</td><td>الثقافة الإسلامية ٢</td><td>٢</td><td>٠</td><td>٢</td></tr>
                         <tr><td>٤</td><td>عال ١٢٤</td><td>أساسيات علوم الحاسب</td><td>٢</td><td>٠</td><td>٢</td></tr>
                         <tr><td>٥</td><td>ريض ١٢٥</td><td>حساب التكامل</td><td>٣</td><td>٠</td><td>٣</td></tr>
@@ -282,9 +299,9 @@
                         <input type="email" placeholder="mohammedbamhraz@gmail.com" aria-label="البريد الإلكتروني" readonly>
                     </div>
     
-                    <a href="https://www.instagram.com/jizz2_/" target="_blank" class="contact-item social-link instagram">
+                    <a href="https://www.instagram.com/coders__9/" target="_blank" rel="noopener noreferrer" class="contact-item social-link instagram">
                         <i class="fab fa-instagram-square"></i>
-                        <span>@jizz2_</span>
+                        <span>@coders__9</span>
                     </a>
                     
                 
@@ -294,7 +311,7 @@
     
             <div class="footer-box bot-box">
                 <h2>بوت الدفعة 🤖</h2>
-                <a href="https://t.me/cCS9s_bot" target="_blank" class="telegram-icon">
+                <a href="https://t.me/cCS9s_bot" target="_blank" rel="noopener noreferrer" class="telegram-icon">
                     <i class="fab fa-telegram-plane"></i>
                 </a>
                 <p class="bot-description">
@@ -311,14 +328,14 @@
         <span class="copyright-symbol">©</span>
         <span class="year">2026 CSHUB</span>
         <span>تم الإنشاء بواسطة</span>
-        <span class="highlight-entity">الطالب محمد عبدالله بامحرز</span>
+        <span class="highlight-entity">اللجنة العلمية</span>
 
         <span>جميع الحقوق محفوظة.</span>
     </div>
 </div>
 
 <button class="a11y-toggle" aria-pressed="false" aria-label="تفعيل وضع الاحتياجات الخاصة">
-  ♿ وضع الوصول
+ وضع الوصول
 </button>
 
 <script src="voice.js"></script>

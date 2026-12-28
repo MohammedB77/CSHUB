@@ -34,7 +34,7 @@
         <nav aria-label="التنقل الرئيسي">
             <ul>
                 <li>
-                    <a href="index.HTML"
+                    <a href="index.html"
                        class="active-link"
                        aria-current="page"
                        id="home">الرئيسية</a>
@@ -56,7 +56,11 @@
     </header>
 
     <!-- القسم الرئيسي والكرة الأرضية -->
-    <main class="main-content hero-globe-section">
+    <a class="skip-link" href="#main-content">انتقل إلى المحتوى الرئيسي</a>
+    <main id="main-content" class="main-content hero-globe-section">
+        <div class="binary-drift" aria-hidden="true">
+            <span>0101</span><span>001</span><span>1010</span><span>011</span>
+        </div>
 
         <div class="text-box hero-intro-text" id="intro-text">
             <p>
@@ -64,6 +68,9 @@
                 في علوم الحاسب <br>
                 بسهولة
             </p>
+            <div class="terminal-line" aria-label="بدء رحلة التعلم">
+                <span class="terminal-prompt">$</span><span class="terminal-text"></span><span class="terminal-cursor" aria-hidden="true"></span>
+            </div>
         </div>
 
         <div class="globe-wrapper" id="globeWrapper">
@@ -479,10 +486,11 @@
                 <span class="copyright-symbol" aria-hidden="true">©</span>
                 <span class="year">2026 CSHUB</span>
                 <span>تم الإنشاء بواسطة</span>
-                <span class="highlight-entity">الطالب محمد عبدالله بامحرز</span>
+                <span class="highlight-entity">اللجنة العلمية</span>
                 <span>جميع الحقوق محفوظة.</span>
             </div>
         </div>
+        <p class="learning-signature" aria-hidden="true">// واصل التعلّم</p>
     </footer>
 
     <!-- زر الوصول -->

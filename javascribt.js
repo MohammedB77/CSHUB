@@ -1,5 +1,4 @@
 
-<script>
 (() => {
     const stage = document.getElementById('csGlobeStage');
     const globe = document.getElementById('csGlobe');
@@ -88,4 +87,3 @@
 
     render();
 })();
-</script>

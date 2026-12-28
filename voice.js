@@ -1,5 +1,47 @@
 let a11yEnabled = localStorage.getItem("a11y") === "true";
 
+const terminalText = document.querySelector(".terminal-text");
+if (terminalText) {
+  const command = "start-learning --cs";
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reducedMotion) {
+    terminalText.textContent = command;
+  } else {
+    command.split("").forEach((character, index) => {
+      window.setTimeout(() => { terminalText.textContent += character; }, 55 * index);
+    });
+  }
+}
+
+document.querySelectorAll('[role="button"]').forEach((element) => {
+  element.addEventListener("keydown", (event) => {
+    if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      element.click();
+    }
+  });
+});
+
+document.querySelectorAll(".semester-level").forEach((semester) => {
+  const title = semester.querySelector(".level-title");
+  const content = semester.querySelector(".table-responsive");
+  if (!title || !content) return;
+
+  const toggle = document.createElement("button");
+  toggle.type = "button";
+  toggle.className = "semester-toggle";
+  toggle.textContent = "طي الفصل";
+  toggle.setAttribute("aria-expanded", "true");
+  title.append(toggle);
+
+  toggle.addEventListener("click", () => {
+    const isOpen = toggle.getAttribute("aria-expanded") === "true";
+    toggle.setAttribute("aria-expanded", String(!isOpen));
+    toggle.textContent = isOpen ? "فتح الفصل" : "طي الفصل";
+    content.hidden = isOpen;
+  });
+});
+
 function speak(text) {
   if (!text || !a11yEnabled) return;
 
@@ -794,4 +836,3 @@ if (document.body.classList.contains("certificates-page")) {
   requestAnimationFrame(animate);
 
 })();
-
