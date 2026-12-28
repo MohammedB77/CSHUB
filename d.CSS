@@ -3460,7 +3460,7 @@ html{scroll-behavior:smooth}
 @media(max-width:992px){.globe-wrapper .element-left-1{left:20%!important}.globe-wrapper .student-illustration{left:72%}}
 @media(max-width:600px){
   .globe-wrapper{height:380px;min-height:380px}
-  .globe-wrapper .college-building-element{top:35%;bottom:auto}
-  .globe-wrapper .element-left-1{top:54%!important;left:10%!important}
-  .globe-wrapper .student-illustration{top:58%;left:80%}
+  .globe-wrapper .college-building-element{top:34%;bottom:auto}
+  .globe-wrapper .element-left-1{top:43%!important;left:10%!important}
+  .globe-wrapper .student-illustration{top:43%;left:auto;right:12%}
 }
